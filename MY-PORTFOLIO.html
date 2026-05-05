@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="https://cloudflare.com">
+    <style>
+        /* Base Reset & Animations */
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Consolas', 'Monaco', monospace; }
+        body { background-color: #020617; color: white; overflow-x: hidden; }
+        .view { display: none; min-height: 100vh; width: 100%; animation: slideIn 0.5s ease-out; }
+        .active { display: block; }
+        @keyframes slideIn { from { opacity: 0; transform: translateX(50px); } to { opacity: 1; transform: translateX(0); } }
+        
+        /* Helper Classes for the Divs */
+        .container { max-width: 1200px; margin: auto; padding: 4rem 2rem; }
+        .glass-panel { background: rgba(15, 23, 42, 0.8); padding: 3rem; border-radius: 15px; border-left: 5px solid #00f2ff; backdrop-filter: blur(10px); }
+        .nav-card { height: 180px; border-radius: 15px; position: relative; overflow: hidden; cursor: pointer; transition: 0.3s; border: 1px solid rgba(0, 242, 255, 0.3); display: flex; align-items: center; justify-content: center; background: rgba(0, 0, 0, 0.4); }
+        .nav-card:hover { border-color: #00f2ff; box-shadow: 0 0 30px rgba(0, 242, 255, 0.3); transform: translateY(-5px); }
+        .nav-card img { position: absolute; width: 100%; height: 100%; object-fit: cover; opacity: 0.3; }
+        .nav-card span { position: relative; font-size: 1.5rem; font-weight: bold; letter-spacing: 5px; z-index: 2; }
+    </style>
+</head>
+<body>
+
+    <!-- HOME VIEW -->
+    <div id="home" class="view active" style="background: linear-gradient(rgba(2, 6, 23, 0.8), rgba(2, 6, 23, 0.8)), url('https://unsplash.com') center/cover fixed;">
+        <div class="container">
+            <div class="hero" style="text-align: center; padding-top: 5rem;">
+                <h1 style="font-size: 3.5rem; color: #00f2ff; text-shadow: 0 0 20px #00f2ff; text-transform: uppercase;">PORTFOLIO</h1>
+                <p style="font-size: 1.1rem; color: #bc13fe; margin-top: 10px;">Amrita Vishwa Vidyapeetham</p>
+                
+                <!-- Bio Div -->
+                <div class="glass-panel" style="margin-top: 2rem; border-left-color: #bc13fe;">
+                    <h3 style="color: #00f2ff; margin-bottom: 10px;">G Harsha Vardhan</h3>
+                    <p>CSE Student. I build logic-driven software and solve complex digital puzzles.</p>
+                </div>
+            </div>
+
+            <!-- Navigation Div -->
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; margin: 4rem 0;">
+                <div class="nav-card" onclick="showView('skills')">
+                    <img src="C:\Users\G HARSHA VARDHAN\OneDrive - Amrita university\Pictures - Copy\images.jpg" alt="Skills">
+                    <span>SKILLS</span>
+                </div>
+                <div class="nav-card" onclick="showView('projects')">
+                    <img src="C:\Users\G HARSHA VARDHAN\OneDrive - Amrita university\Pictures - Copy\download.jpg" alt="Projects">
+                    <span>PROJECTS</span>
+                </div>
+                <div class="nav-card" onclick="showView('hobbies')">
+                    <img src="C:\Users\G HARSHA VARDHAN\OneDrive - Amrita university\Pictures - Copy\download (1).jpg" alt="Hobbies">
+                    <span>HOBBIES</span>
+                </div>
+            </div>
+
+            <!-- Contact Div -->
+            <div style="margin-top: 4rem; padding: 3rem; background: rgba(0, 0, 0, 0.6); border: 1px solid rgba(0, 242, 255, 0.3); border-radius: 15px; text-align: center;">
+                <h2 style="color: #00f2ff; letter-spacing: 3px;">CONNECT_WITH_ME</h2>
+                <div style="margin-top: 20px; color: #bc13fe; font-size: 1.1rem;">
+                    <p><i class="fa-solid fa-envelope"></i> panduladdu157@gmail.com</p>
+                    <p><i class="fa-solid fa-phone"></i> +91 8309117008</p>
+                </div>
+		<div style="display: flex; justify-content: center; gap: 4rem;">
+        <!-- GitHub with Blue Glow -->
+        		<a href="https://github.com/HARSHA-1119" target="_blank" style="text-decoration: none;">
+            			<div style="width: 80px; height: 80px; display: flex; align-items: center; justify-content: center; border-radius: 50%; background: #020617; border: 2px solid #00f2ff; transition: 0.4s; box-shadow: 0 0 10px #00f2ff;" 
+                 		onmouseover="this.style.boxShadow='0 0 30px #00f2ff', this.style.transform='scale(1.1)'" 
+                 		onmouseout="this.style.boxShadow='0 0 10px #00f2ff', this.style.transform='scale(1)'">
+                		<i class="fa-brands fa-github" style="font-size: 3rem; color: #f0f6fc;"></i>
+				<img src="C:\Users\G HARSHA VARDHAN\OneDrive - Amrita university\Pictures - Copy\download.png" alt="GitHub" style="width: 100%; height: 100%; object-fit: cover;">
+            			</div>
+        		</a>
+
+        <!-- LinkedIn with Deep Blue Glow -->
+        		<a href="https://www.linkedin.com/in/g-harsha-vardhan-aaa053375" target="_blank" style="text-decoration: none;">
+            			<div style="width: 80px; height: 80px; display: flex; align-items: center; justify-content: center; border-radius: 50%; background: #020617; border: 2px solid #0077b5; transition: 0.4s; box-shadow: 0 0 10px #0077b5;" 
+                 		onmouseover="this.style.boxShadow='0 0 30px #0077b5', this.style.transform='scale(1.1)'" 
+                 		onmouseout="this.style.boxShadow='0 0 10px #0077b5', this.style.transform='scale(1)'">
+                		<i class="fa-brands fa-linkedin" style="font-size: 3rem; color: #0077b5;"></i>
+				<img src="C:\Users\G HARSHA VARDHAN\OneDrive - Amrita university\Pictures - Copy\downloadn.png" alt="LinkedIn" style="width: 100%; height: 100%; object-fit: cover;">
+            			</div>
+        		</a>
+    		</div>
+                <div style="display: flex; justify-content: center; gap: 3rem; margin-top: 2rem;">
+                    <a href="https://github.com" target="_blank" style="font-size: 3rem; color: white; transition: 0.3s;"><i class="fa-brands fa-github"></i></a>
+                    <a href= target="_blank" style="font-size: 3rem; color: white; transition: 0.3s;"><i class="fa-brands fa-linkedin"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- SKILLS VIEW -->
+    <div id="skills" class="view" style="background: linear-gradient(rgba(2, 6, 23, 0.9), rgba(2, 6, 23, 0.9)), url('https://unsplash.com') center/cover fixed;">
+        <div class="container">
+            <button class="back-btn" onclick="showView('home')" style="display: inline-block; margin-bottom: 2rem; padding: 0.7rem 1.5rem; background: transparent; color: #00f2ff; border: 2px solid #00f2ff; border-radius: 5px; cursor: pointer; font-weight: bold;">RETURN_HOME</button>
+            <div class="glass-panel">
+                <h2 style="color: #00f2ff;">// TECH_STACK</h2>
+                <div style="margin-top: 2rem;">
+                    <h3>> PYTHON & DATA SCIENCE</h3>
+                    <p>Advanced data visualization and predictive modeling. Below is the NSE Gold Market Trend analyzed for Jan 2025:</p>
+                    <img src="C:\Users\G HARSHA VARDHAN\Downloads\Gemini_Generated_Image_445rc5445rc5445r.png" style="width: 100%; max-width: 800px; margin-top: 20px; border-radius: 10px; border: 1px solid #00f2ff;" alt="NSE Gold Graph Jan 2025">
+                    <br><br>
+                    <h3>> JAVA</h3>
+                    <p>Application development with a focus on high-performance algorithms.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- PROJECTS VIEW -->
+    <div id="projects" class="view" style="background: linear-gradient(rgba(2, 6, 23, 0.9), rgba(2, 6, 23, 0.9)), url('https://unsplash.com') center/cover fixed;">
+        <div class="container">
+            <button class="back-btn" onclick="showView('home')" style="display: inline-block; margin-bottom: 2rem; padding: 0.7rem 1.5rem; background: transparent; color: #00f2ff; border: 2px solid #00f2ff; border-radius: 5px; cursor: pointer; font-weight: bold;">RETURN_HOME</button>
+            <div class="glass-panel">
+                <h2 style="color: #00f2ff;">// DATA_LOGS</h2>
+                <h3 style="margin-top: 1rem;">STOCK MARKET ANALYSIS: GOLD (JAN 2025)</h3>
+                <p>Analyzing NSE Gold fluctuations through Python-driven logic.</p>
+		<img src="C:\Users\G HARSHA VARDHAN\Downloads\Gemini_Generated_Image_445rc5445rc5445r.png" style="width: 100%; max-width: 800px; margin-top: 20px; border-radius: 10px; border: 1px solid #00f2ff;" alt="NSE Gold Graph Jan 2025">
+                <br><br>
+                <table style="width: 100%; border-collapse: collapse; margin-top: 2rem;">
+                    <thead style="text-align: left; color: #00f2ff; border-bottom: 2px solid #00f2ff;">
+                        <tr><th style="padding: 1rem;">WEEK</th><th style="padding: 1rem;">OPEN (₹)</th><th style="padding: 1rem;">CLOSE (₹)</th><th style="padding: 1rem;">TREND</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td style="padding: 1rem; border-bottom: 1px solid rgba(0, 242, 255, 0.1);">01</td><td style="padding: 1rem; border-bottom: 1px solid rgba(0, 242, 255, 0.1);">72,100</td><td style="padding: 1rem; border-bottom: 1px solid rgba(0, 242, 255, 0.1);">72,400</td><td style="padding: 1rem; border-bottom: 1px solid rgba(0, 242, 255, 0.1); color: #00f2ff;">UP</td></tr>
+                        <tr><td style="padding: 1rem; border-bottom: 1px solid rgba(0, 242, 255, 0.1);">02</td><td style="padding: 1rem; border-bottom: 1px solid rgba(0, 242, 255, 0.1);">72,400</td><td style="padding: 1rem; border-bottom: 1px solid rgba(0, 242, 255, 0.1);">71,900</td><td style="padding: 1rem; border-bottom: 1px solid rgba(0, 242, 255, 0.1); color: #bc13fe;">DOWN</td></tr>
+                    </tbody>
+                </table>
+		<table border="1" cellpadding="10" style="border-collapse: collapse; font-family: sans-serif; width: 100%;">
+  			<thead>
+    				<tr style="background-color: #1c1c1c; color: white;">
+      				<th>Analysis Factor</th>
+      				<th>Details & Technical Levels</th>
+    				</tr>
+  			</thead>
+  			<tbody>
+    				<tr>
+      				<td><strong>Liquidity Sweep</strong></td>
+			        <td>Price recently tested the <strong>$2,630</strong> support level. Significant buy-side liquidity is often gathered near prior swing lows (like the early Jan support) before an upward expansion.</td>
+    				</tr>
+    				<tr>
+      				<td><strong>Resistance / Take Profit (TP)</strong></td>
+      				<td>Key resistance is at <strong>$2,725</strong>. If breached, the next major target for taking profits is projected around <strong>$2,790–$2,800</strong>.</td>
+    				</tr>
+    				<tr>
+      				<td><strong>Support / Stop Loss (SL)</strong></td>
+      				<td>Main support sits at <strong>$2,630</strong>. A conservative stop loss would typically be placed just below this psychological floor or the lower Bollinger Band.</td>
+    				</tr>
+    				<tr>
+      				<td><strong>Inflation (Inflammation)</strong></td>
+      				<td>The market analysis sidebar notes that <strong>persistent inflation</strong> and central bank buying are the primary fundamental drivers pushing gold higher as a safe-haven asset.</td>
+    				</tr>
+    				<tr>
+      				<td><strong>Volatility</strong></td>
+      				<td>Volatility spiked mid-January (seen in the volume indicators). High standard deviation and Bollinger Band expansion indicate rapid market movements driven by geopolitical tensions.</td>
+    				</tr>
+  			</tbody>
+		</table>
+            </div>
+        </div>
+    </div>
+
+    <!-- HOBBIES VIEW -->
+    <div id="hobbies" class="view" style="background: linear-gradient(rgba(2, 6, 23, 0.9), rgba(2, 6, 23, 0.9)), url('https://unsplash.com') center/cover fixed;">
+        <div class="container">
+            <button class="back-btn" onclick="showView('home')" style="display: inline-block; margin-bottom: 2rem; padding: 0.7rem 1.5rem; background: transparent; color: #00f2ff; border: 2px solid #00f2ff; border-radius: 5px; cursor: pointer; font-weight: bold;">RETURN_HOME</button>
+            <div class="glass-panel">
+                <h2 style="color: #00f2ff;">// CORE_INTERESTS</h2>
+                <ul style="list-style: none; margin-top: 1rem;">
+                    <li style="margin-bottom: 1rem;">>> PLAYING BASKETBALL</li>
+			<img src="C:\Users\G HARSHA VARDHAN\OneDrive - Amrita university\Pictures - Copy\thumb-1920-856242.jpg" alt="Hobbies" style="width: 100%; max-width: 800px; margin-top: 20px;">
+			<br></br>
+                    <li style="margin-bottom: 1rem;">>> INVENTING NEW TECH</li>
+			<img src="C:\Users\G HARSHA VARDHAN\OneDrive - Amrita university\Pictures - Copy\download (3).jpg" alt="Hobbies" style="width: 100%; max-width: 800px; margin-top: 20px;">
+			<br></br>
+                    <li style="margin-bottom: 1rem;">>> SOLVING MATH PUZZLES</li>
+			<img src="C:\Users\G HARSHA VARDHAN\OneDrive - Amrita university\Pictures - Copy\download (6).jpg" alt="Hobbies" style="width: 100%; max-width: 800px; margin-top: 20px;">
+			<br></br>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function showView(viewId) {
+            document.querySelectorAll('.view').forEach(v => v.classList.remove('active'));
+            document.getElementById(viewId).classList.add('active');
+            window.scrollTo(0, 0);
+        }
+    </script>
+</body>
+</html>
